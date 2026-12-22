@@ -11,6 +11,9 @@ Dashboard de demanda de búsqueda en Google (Colombia) para Spring Step, las mar
 3. **Competencia:** los competidores definidos por el cliente y otros del sector, marcados con `*`.
 4. **Temporada:** keywords del calendario 2027.
 
+## Share of Search
+Búsquedas de Spring Step ÷ (búsquedas de Spring Step + búsquedas de sus competidores), mes a mes. El dashboard permite calcularlo con todos los competidores o solo con la lista inicial del cliente (sin los marcados con `*`).
+
 ## Qué hay que saber de los datos
 - Fuente: Planificador de palabras clave de Google Ads. Google publica **por mes** y con cifras redondeadas. La revisión es semanal, pero los números cambian cuando sale un mes nuevo.
 - `config/seguimiento.json` congela las keywords seguidas para que los totales sean comparables. Para volver a elegirlas, se borra ese archivo.
