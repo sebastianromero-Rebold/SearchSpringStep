@@ -26,9 +26,10 @@ B={ # solo terminos que apuntan a calzado; nombres ambiguos van con categoria
 for g,k in B.items(): add('marcas',g,k)
 C={'Calzado Bucaramanga':['calzado bucaramanga','zapatos calzado bucaramanga'],'Bata':['bata zapatos','zapatos bata','bata colombia'],
 'Calzatodo':['calzatodo','zapatos calzatodo'],'Croydon':['croydon','zapatos croydon'],'Calzado Rómulo':['calzado romulo','zapatos romulo'],
-'Calzado Nueva Moda':['calzado nueva moda','nueva moda zapatos'],'Payless ShoeSource':['payless','payless colombia','zapatos payless']}
+'Calzado Nueva Moda':['calzado nueva moda','nueva moda zapatos'],'Payless ShoeSource':['payless','payless colombia','zapatos payless'],
+'CalzAcosta':['calzacosta', 'zapatos calzacosta', 'calza costa', 'calzado calzacosta', 'tenis calzacosta', 'calzacosta colombia']}
 for g,k in C.items(): add('competencia',g,k)
-E={'Bosi':['bosi','zapatos bosi'],'Vélez':['cueros velez','zapatos velez'],'Aquiles':['zapatos aquiles'],'Evacol':['evacol','zapatos evacol'],
+E={'Aquiles':['zapatos aquiles'],'Evacol':['evacol','zapatos evacol'],
 'Dafiti':['dafiti','dafiti zapatos'],'Brahma':['botas brahma','zapatos brahma'],'Mussi':['mussi zapatos'],'Bubble Gummers':['bubble gummers']}
 for g,k in E.items(): add('competencia',g,k,sugerido=True)
 MES={m:i+1 for i,m in enumerate('Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre'.split())}

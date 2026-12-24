@@ -530,28 +530,34 @@
   "grupo": "Payless ShoeSource"
  },
  {
-  "keyword": "bosi",
+  "keyword": "calzacosta",
   "capitulo": "competencia",
-  "grupo": "Bosi",
-  "sugerido": true
+  "grupo": "CalzAcosta"
  },
  {
-  "keyword": "zapatos bosi",
+  "keyword": "zapatos calzacosta",
   "capitulo": "competencia",
-  "grupo": "Bosi",
-  "sugerido": true
+  "grupo": "CalzAcosta"
  },
  {
-  "keyword": "cueros velez",
+  "keyword": "calza costa",
   "capitulo": "competencia",
-  "grupo": "Vélez",
-  "sugerido": true
+  "grupo": "CalzAcosta"
  },
  {
-  "keyword": "zapatos velez",
+  "keyword": "calzado calzacosta",
   "capitulo": "competencia",
-  "grupo": "Vélez",
-  "sugerido": true
+  "grupo": "CalzAcosta"
+ },
+ {
+  "keyword": "tenis calzacosta",
+  "capitulo": "competencia",
+  "grupo": "CalzAcosta"
+ },
+ {
+  "keyword": "calzacosta colombia",
+  "capitulo": "competencia",
+  "grupo": "CalzAcosta"
  },
  {
   "keyword": "zapatos aquiles",

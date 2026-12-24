@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Spring Step · Radar de búsquedas en Colombia</title>
 <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png"><link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="styles.css?v=2"></head><body>
+<link rel="stylesheet" href="styles.css?v=3"></head><body>
 <header class="top"><div><h1>Spring Step · Radar de búsquedas</h1><p id="estado" class="sub">Cargando datos…</p></div></header>
 <div class="filtros" id="filtros" role="group" aria-label="Filtros">
  <div class="seg" id="capSeg" role="group" aria-label="Capítulo"></div>
@@ -23,13 +23,15 @@
   <section class="card"><h2>Spring Step frente a la competencia</h2><p class="sub" id="cmpSub"></p><div id="comp"></div></section>
   <section class="card"><h2>Picos detectados</h2><p class="sub">Meses con al menos 25 % más que el promedio de los 3 anteriores. <b>Atípico</b>: el mismo mes del año previo no tuvo pico, así que conviene mirar qué hizo la marca.</p><div class="seg" id="pkSeg"><button data-p="todos">Todos</button><button data-p="atipico">Solo atípicos</button></div><div id="picos" class="scroll"></div></section>
  </div>
- <section class="card"><h2>Tendencias de temporada</h2><p class="sub">Índice por mes: 100 es un mes promedio de ese tema. Usa todo el histórico completo, sin importar el periodo elegido. El punto marca el mes previsto en el calendario 2027. Se omiten los temas con menos de 50 búsquedas al mes.</p><div id="calor" class="scrollx"></div></section>
+ <section class="card"><h2>Marcas vendidas por Spring Step</h2><p class="sub" id="venSub"></p><div id="vend" class="cols"></div></section>
+ <section class="card"><h2>Tendencias de temporada</h2><p class="sub">Índice por mes: 100 es un mes promedio de ese tema. Usa todo el histórico completo, sin importar el periodo elegido. El punto marca el mes previsto en el calendario 2027. «Prom. mes» son las búsquedas mensuales promedio de una keyword del tema. Se omiten los temas que en total suman menos de 50 búsquedas al mes.</p><div id="calor" class="scrollx"></div></section>
  <section class="card"><div class="cab"><div><h2>Keywords más relevantes</h2><p class="sub" id="tbSub"></p></div><button id="csv" class="plano">Descargar CSV</button></div>
   <div class="scrollx"><table id="tabla"></table></div><div class="pag" id="pag"></div></section>
  <section class="card nota"><h2>Cómo leer el Share of Search</h2><ul>
   <li><b>Qué es:</b> el porcentaje de búsquedas que recibe una marca frente al total de búsquedas de todas las marcas comparadas. Un 5 % significa que, de cada 100 búsquedas del grupo, 5 son de esa marca.</li>
   <li><b>Cómo se calcula:</b> búsquedas de Spring Step ÷ (búsquedas de Spring Step + búsquedas de sus competidores) × 100, mes a mes.</li>
   <li><b>Cómo se interpreta:</b> si sube, la marca gana interés frente a su competencia, aunque las búsquedas totales bajen. Si las búsquedas suben pero el share baja, los competidores crecieron más.</li>
+  <li><b>En las marcas vendidas:</b> búsquedas de la marca ÷ búsquedas de todas las marcas vendidas × 100. Es una base distinta, así que no se compara con el share frente a la competencia.</li>
   <li><b>Los cambios van en puntos porcentuales (pp):</b> pasar de 3 % a 4 % es subir 1 pp.</li>
   <li><b>Qué lo limita:</b> depende de los competidores incluidos, así que solo se deben comparar cifras con la misma base. Mide interés en Google, no ventas ni participación de mercado.</li></ul>
   <h2>Cómo leer estos datos</h2><ul>
@@ -38,4 +40,4 @@
   <li>El total de cada marca suma las keywords seguidas de esa marca (hasta 25 ideas más la lista base). Las variantes que Google reporta con la misma serie se cuentan una sola vez.</li>
   <li>Croydon aparece como marca vendida y como competidor; en los totales generales se cuenta una vez.</li>
   <li>Las marcas con nombre común (Venus, Lisboa, Santorini, Osiris…) solo incluyen búsquedas con una palabra de calzado y pueden contener ruido.</li></ul><p class="sub" id="sinvol"></p></section>
-</main><div id="tip" class="tip" hidden></div><script src="config.js"></script><script src="app.js?v=3"></script></body></html>
+</main><div id="tip" class="tip" hidden></div><script src="config.js?v=2"></script><script src="app.js?v=4"></script></body></html>

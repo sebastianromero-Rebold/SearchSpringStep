@@ -31,8 +31,8 @@ P={'Spring Step':(r's+pr[iy]n[gt]?s? ?s?ste?ps?\b|spring (zapatos|calzado)|(zapa
 'Everlast':(r'everlast',1),'NRGY':(r'nrgy',0),'Santorini':(r'santorini',1),'Skechers':(r's[kq]u?echers',0),'Sr Rana':(r'sr rana|senor rana',0),
 'Via Marte':(r'via marte',0),'BR Sport':(r'\bbr sport',0),'Croydon':(r'cro[yi]don',0),'Olympikus':(r'ol[yi]mpikus',0),'Spieler':(r'spieler',1),
 'Calzado Bucaramanga':(r'calzado bucaramanga|bucaramanga calzado',0),'Bata':(r'\bbata\b(?!s)',1),'Calzatodo':(r'calza ?todo',0),
-'Calzado Rómulo':(r'romulo',1),'Calzado Nueva Moda':(r'nueva moda',1),'Payless ShoeSource':(r'payless',0),'Bosi':(r'\bbosi\b',0),
-'Vélez':(r'\bvelez\b',1),'Aquiles':(r'aquiles',1),'Evacol':(r'evacol',0),'Dafiti':(r'dafiti',1),'Brahma':(r'\bbrahma',1),'Mussi':(r'\bmussi',1),'Bubble Gummers':(r'bubble ?gum+ers',0)}
+'Calzado Rómulo':(r'romulo',1),'Calzado Nueva Moda':(r'nueva moda',1),'Payless ShoeSource':(r'payless',0),'CalzAcosta':(r'calza ?costa',0),
+'Aquiles':(r'aquiles',1),'Evacol':(r'evacol',0),'Dafiti':(r'dafiti',1),'Brahma':(r'\bbrahma',1),'Mussi':(r'\bmussi',1),'Bubble Gummers':(r'bubble ?gum+ers',0)}
 NO=re.compile(r'medica|laborator|enfermer|antifluido|tendon|futbolista|cerveza|llanta|\bbano\b|dormir|levantadora|hospital|quirurg|desechable|\bblanca\b.*\bbata\b|\bbatas\b|para colorear|dibujo|empleo|trabaja con|usa\b|mexico|peru|chile|argentina|espana|ecuador|panama')
 TOPE=25; MINIMO=50
 grupos={}
